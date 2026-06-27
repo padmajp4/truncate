@@ -31,9 +31,11 @@ describe('truncate', () => {
     expect(result.length).toBeLessThanOrEqual(3)
   })
 
-  it('throws RangeError for maxLength <= 0', () => {
+  it('throws RangeError for maxLength <= 0 or non-finite', () => {
     expect(() => truncate('hello', 0)).toThrow(RangeError)
     expect(() => truncate('hello', -1)).toThrow(RangeError)
+    expect(() => truncate('hello', Infinity)).toThrow(RangeError)
+    expect(() => truncate('hello', NaN)).toThrow(RangeError)
   })
 
   it('handles empty string', () => {

@@ -4,7 +4,7 @@ export interface TruncateOptions {
 }
 
 export function truncate(input: string, maxLength: number, options: TruncateOptions = {}): string {
-  if (maxLength <= 0) throw new RangeError('truncate: maxLength must be greater than 0')
+  if (!Number.isFinite(maxLength) || maxLength <= 0) throw new RangeError('truncate: maxLength must be a finite number greater than 0')
 
   const { suffix = '...', wordBoundary = true } = options
 

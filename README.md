@@ -41,7 +41,7 @@ Returns a `string` of at most `maxLength` characters (including suffix). Throws 
 ## Notes
 
 - The `maxLength` limit includes the suffix length — `truncate('hello world', 10)` returns an 8-char string (`'hello...'`) not a 10+3 char string.
-- Passing `maxLength <= 0` throws a `RangeError`.
+- Passing `maxLength <= 0`, `Infinity`, or `NaN` throws a `RangeError`.
 
 ## License
 
