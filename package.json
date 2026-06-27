@@ -1,6 +1,6 @@
 {
   "name": "@padmaj/truncate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Truncate strings at word boundaries with a customizable suffix. Zero dependencies. TypeScript-first.",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -12,7 +12,9 @@
       "require": "./dist/index.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/padmajp4/truncate.git"
@@ -23,7 +25,13 @@
     "test:watch": "vitest",
     "prepublishOnly": "npm run build && npm test"
   },
-  "keywords": ["truncate", "string", "ellipsis", "word-boundary", "text"],
+  "keywords": [
+    "truncate",
+    "string",
+    "ellipsis",
+    "word-boundary",
+    "text"
+  ],
   "author": "Padmaj P Kumar",
   "license": "MIT",
   "devDependencies": {
